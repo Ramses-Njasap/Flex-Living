@@ -1,0 +1,2429 @@
+{
+  "status": "success",
+  "result": [
+    {
+      "id": 7453,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Shane and family are wonderful! Would definitely host again :)",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-21 22:45:14",
+      "guestName": "Shane Finkelstein",
+      "listingName": "2B N1 A - 29 Shoreditch Heights"
+    },
+    {
+      "id": 7454,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent guests, very clean and communicative. Highly recommend!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-22 09:15:00",
+      "guestName": "Elena Rodriguez",
+      "listingName": "Seaside Villa Marbella"
+    },
+    {
+      "id": 7455,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Left the apartment in perfect condition. A pleasure to host.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-23 14:22:01",
+      "guestName": "Marcus Chen",
+      "listingName": "Urban Loft Downtown"
+    },
+    {
+      "id": 7456,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Wonderful family, very respectful of the house rules. Hope to see them again.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 8
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-24 11:05:47",
+      "guestName": "The Johnson Family",
+      "listingName": "Alpine Mountain Chalet"
+    },
+    {
+      "id": 7457,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Perfect guests! Communication was clear and they left everything spotless.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-25 16:30:22",
+      "guestName": "Sophie Williams",
+      "listingName": "The Artist's Garden Studio"
+    },
+    {
+      "id": 7458,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very polite and tidy. Would be happy to host them anytime.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 7
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-26 18:40:15",
+      "guestName": "Amir Al-Jamil",
+      "listingName": "City Center Apartment"
+    },
+    {
+      "id": 7459,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great communication and left the place very clean. No issues at all.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-08-27 12:11:33",
+      "guestName": "Chloe Smith",
+      "listingName": "Beachfront Bungalow"
+    },
+    {
+      "id": 7460,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful and quiet guests. The apartment was in great shape after their stay.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-28 20:05:59",
+      "guestName": "Thomas Wright",
+      "listingName": "Historic Townhouse"
+    },
+    {
+      "id": 7461,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Fantastic guests! Very understanding when there was a small maintenance issue.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-29 13:45:01",
+      "guestName": "Priya Sharma",
+      "listingName": "Modern High-Rise Condo"
+    },
+    {
+      "id": 7462,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "A delight to host. Left everything neat and tidy.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-30 10:20:18",
+      "guestName": "Olivia Martinez",
+      "listingName": "Cozy Country Cottage"
+    },
+    {
+      "id": 7463,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and followed all instructions perfectly. Excellent guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-31 17:55:44",
+      "guestName": "Ben Miller",
+      "listingName": "The Downtown Loft"
+    },
+    {
+      "id": 7464,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Communication was prompt and clear. The house was spotless upon departure.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-01 14:33:07",
+      "guestName": "Liam Jones",
+      "listingName": "Skyline View Apartment"
+    },
+    {
+      "id": 7465,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful of the property and neighbors. Would host again.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 8
+        },
+        {
+          "category": "communication",
+          "rating": 7
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-02 19:22:50",
+      "guestName": "Anna Kowalski",
+      "listingName": "Quiet Suburban Home"
+    },
+    {
+      "id": 7466,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Absolutely perfect guests. Treated the home with great care.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-03 11:10:25",
+      "guestName": "Noah Wilson",
+      "listingName": "Lakeside Retreat Cabin"
+    },
+    {
+      "id": 7467,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very tidy and polite. A pleasure to have.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-04 15:47:12",
+      "guestName": "Isabella Davis",
+      "listingName": "Sunny Studio Flat"
+    },
+    {
+      "id": 7468,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great communication throughout their stay. Left everything very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-05 08:55:39",
+      "guestName": "James Taylor",
+      "listingName": "The Executive Suite"
+    },
+    {
+      "id": 7469,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Followed all house rules and were very clean. Recommended!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-06 21:30:04",
+      "guestName": "Emma Brown",
+      "listingName": "Garden District Apartment"
+    },
+    {
+      "id": 7470,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent guests. Very understanding and left the place immaculate.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-07 13:15:28",
+      "guestName": "Michael Clark",
+      "listingName": "Mountain View Getaway"
+    },
+    {
+      "id": 7471,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Pleasant guests, good communication, and left the property clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-08 16:40:52",
+      "guestName": "Sofia Hernandez",
+      "listingName": "City Lights Penthouse"
+    },
+    {
+      "id": 7472,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful of the space and very clean. Welcome back any time.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-09 10:25:17",
+      "guestName": "Ethan Anderson",
+      "listingName": "The Cozy Nook"
+    },
+    {
+      "id": 7473,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Fantastic guests! Clear communication and left the apartment in great condition.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-10 19:05:41",
+      "guestName": "Mia Roberts",
+      "listingName": "Riverside Loft"
+    },
+    {
+      "id": 7474,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very tidy and quiet guests. No problems at all.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 7
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-11 14:50:06",
+      "guestName": "Alexander Moore",
+      "listingName": "Tranquil Forest Cabin"
+    },
+    {
+      "id": 7475,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Perfect guests! They followed all instructions and left the place spotless.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-12 11:35:30",
+      "guestName": "Charlotte White",
+      "listingName": "Historic Brownstone"
+    },
+    {
+      "id": 7476,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great communication and very respectful of the property. Highly recommend.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-13 17:20:55",
+      "guestName": "William Johnson",
+      "listingName": "Modern Downtown Studio"
+    },
+    {
+      "id": 7477,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Left the apartment very clean and were a pleasure to communicate with.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-14 12:10:20",
+      "guestName": "Amelia Thompson",
+      "listingName": "Beach House Bliss"
+    },
+    {
+      "id": 7478,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful guests who took good care of the place. Thank you!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 8
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-15 20:45:44",
+      "guestName": "Daniel Martin",
+      "listingName": "The Urban Treehouse"
+    },
+    {
+      "id": 7479,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent guests! Very clean and communicative. Welcome back anytime.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-16 09:30:09",
+      "guestName": "Harper Lee",
+      "listingName": "Zen Garden Apartment"
+    },
+    {
+      "id": 7480,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Pleasant and tidy guests. No issues whatsoever.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-17 15:15:33",
+      "guestName": "Henry Garcia",
+      "listingName": "The Classic Victorian"
+    },
+    {
+      "id": 7481,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and followed all check-out procedures perfectly.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-18 10:05:58",
+      "guestName": "Evelyn Rodriguez",
+      "listingName": "Skybridge Apartment"
+    },
+    {
+      "id": 7482,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great guests! Left the home in perfect order.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-19 18:50:22",
+      "guestName": "Jackson Martinez",
+      "listingName": "Harbor View Condo"
+    },
+    {
+      "id": 7483,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Communication was excellent and they were very respectful of the house rules.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-20 13:40:47",
+      "guestName": "Luna Kim",
+      "listingName": "The Minimalist Flat"
+    },
+    {
+      "id": 7484,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Lovely guests, very clean and tidy. Would host again.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-21 11:25:12",
+      "guestName": "Leo Brown",
+      "listingName": "Artist's Loft Soho"
+    },
+    {
+      "id": 7485,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Perfect in every way. Highly recommended as guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-22 16:10:36",
+      "guestName": "Aria Wilson",
+      "listingName": "Sunset Boulevard Apt"
+    },
+    {
+      "id": 7486,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful and clean. A very smooth hosting experience.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-23 14:55:01",
+      "guestName": "Lucas Smith",
+      "listingName": "Parkside Residence"
+    },
+    {
+      "id": 7487,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great communication from booking to checkout. Left the place immaculate.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-24 12:40:25",
+      "guestName": "Layla Jones",
+      "listingName": "The Garden Studio"
+    },
+    {
+      "id": 7488,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very polite and left everything in order. Thank you!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-25 19:20:50",
+      "guestName": "Gabriel Davis",
+      "listingName": "Metropolitan Penthouse"
+    },
+    {
+      "id": 7489,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Fantastic guests! Clear communication and very respectful.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-26 10:15:14",
+      "guestName": "Zoe Miller",
+      "listingName": "Canal View Cottage"
+    },
+    {
+      "id": 7490,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "A pleasure to host. Left the apartment very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-27 17:00:39",
+      "guestName": "Mason Taylor",
+      "listingName": "The Brickwall Loft"
+    },
+    {
+      "id": 7491,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful of the space and very tidy. Welcome back any time.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-28 14:45:03",
+      "guestName": "Hannah Clark",
+      "listingName": "Hilltop Retreat"
+    },
+    {
+      "id": 7492,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent communication and left the place spotless. Perfect guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-09-29 11:30:28",
+      "guestName": "Carter Moore",
+      "listingName": "Design District Flat"
+    },
+    {
+      "id": 7493,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and followed all instructions. A great experience.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-09-30 20:15:52",
+      "guestName": "Scarlett White",
+      "listingName": "The Jazz Age Apartment"
+    },
+    {
+      "id": 7494,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Pleasant and easy to communicate with. Left the home in great condition.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-01 09:00:17",
+      "guestName": "Julian Anderson",
+      "listingName": "Secluded Forest Cabin"
+    },
+    {
+      "id": 7495,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Wonderful guests! Treated the home with respect and were very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-02 15:45:41",
+      "guestName": "Penelope Roberts",
+      "listingName": "Urban Oasis Loft"
+    },
+    {
+      "id": 7496,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Left the apartment exactly as they found it. Great guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-10-03 13:30:06",
+      "guestName": "Grayson Hernandez",
+      "listingName": "The Writer's Retreat"
+    },
+    {
+      "id": 7497,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent communication and very respectful of the neighborhood rules.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+            "category": "communication",
+            "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-04 18:15:30",
+      "guestName": "Riley Martin",
+      "listingName": "Cityscape Apartment"
+    },
+    {
+      "id": 7498,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "A pleasure to host from start to finish. Very tidy and polite.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-05 11:05:55",
+      "guestName": "Nathan Lee",
+      "listingName": "The Vintage Bungalow"
+    },
+    {
+      "id": 7499,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and quiet. Perfect guests for a peaceful stay.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 7
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-06 16:50:19",
+      "guestName": "Liliana Thompson",
+      "listingName": "Tranquil Lakeside House"
+    },
+    {
+      "id": 7500,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Followed all house rules and left the place in excellent condition.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-07 14:35:44",
+      "guestName": "Dylan Garcia",
+      "listingName": "The Modernist Cube"
+    },
+    {
+      "id": 7501,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great guests! Communication was clear and they were very respectful.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-08 12:20:08",
+      "guestName": "Stella Rodriguez",
+      "listingName": "Historic District Loft"
+    },
+    {
+      "id": 7502,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Left the apartment spotless and were a joy to host.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-10-09 19:00:33",
+      "guestName": "Christopher Martinez",
+      "listingName": "The Sunflower Apartment"
+    },
+    {
+      "id": 7503,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful, clean, and communicative. Ideal guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-10 09:45:57",
+      "guestName": "Violet Kim",
+      "listingName": "Mountain Peak Cabin"
+    },
+    {
+      "id": 7504,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very tidy and followed all instructions. A smooth experience.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-11 17:30:22",
+      "guestName": "Andrew Brown",
+      "listingName": "The Gallery Space"
+    },
+    {
+      "id": 7505,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent guests! Would be happy to host them again in the future.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-12 15:15:46",
+      "guestName": "Bella Wilson",
+      "listingName": "Canal Side Studio"
+    },
+    {
+      "id": 7506,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Clean, quiet, and respectful. Perfect guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-13 13:00:11",
+      "guestName": "Joshua Smith",
+      "listingName": "The Orchard House"
+    },
+    {
+      "id": 7507,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great communication throughout their stay. Left everything very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-10-14 18:45:35",
+      "guestName": "Nora Jones",
+      "listingName": "Skyline Penthouse"
+    },
+    {
+      "id": 7508,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "A delight to host. Very understanding and left the place tidy.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-15 10:30:00",
+      "guestName": "Samuel Davis",
+      "listingName": "The Bohemian Flat"
+    },
+    {
+      "id": 7509,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful of the property and very clean. Thank you!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-16 16:15:24",
+      "guestName": "Hazel Miller",
+      "listingName": "Cliffside Retreat"
+    },
+    {
+      "id": 7510,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Perfect guests in every way. Highly recommended.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-17 14:00:49",
+      "guestName": "Eli Taylor",
+      "listingName": "The Glass House"
+    },
+    {
+      "id": 7511,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and followed all check-out instructions. Great guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-10-18 11:45:13",
+      "guestName": "Aurora Clark",
+      "listingName": "The Maple Street Home"
+    },
+    {
+      "id": 7512,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Pleasant and easy to communicate with. Left the home in great shape.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-19 19:25:38",
+      "guestName": "Christian Moore",
+      "listingName": "The Loft on Main"
+    },
+    {
+      "id": 7513,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Wonderful guests! Treated the home with great care and were very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-20 09:10:02",
+      "guestName": "Savannah White",
+      "listingName": "Seaside Escape"
+    },
+    {
+      "id": 7514,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful and tidy. A very smooth hosting experience.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-21 16:55:27",
+      "guestName": "Jonathan Anderson",
+      "listingName": "The Urban Farmhouse"
+    },
+    {
+      "id": 7515,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great communication from start to finish. Left the place immaculate.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-10-22 14:40:51",
+      "guestName": "Nova Roberts",
+      "listingName": "The Poet's Corner"
+    },
+    {
+      "id": 7516,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very polite and left everything in perfect order. Thank you!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-23 12:25:16",
+      "guestName": "Theodore Hernandez",
+      "listingName": "The Observatory Apt"
+    },
+    {
+      "id": 7517,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Fantastic guests! Clear communication and very respectful of the space.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-24 18:05:40",
+      "guestName": "Elena Martin",
+      "listingName": "The Hidden Gem"
+    },
+    {
+      "id": 7518,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "A pleasure to host. Left the apartment very clean and tidy.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-10-25 10:50:05",
+      "guestName": "Hunter Lee",
+      "listingName": "The Riverside Retreat"
+    },
+    {
+      "id": 7519,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful of the space and very clean. Welcome back any time.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-26 16:35:29",
+      "guestName": "Zara Thompson",
+      "listingName": "The Downtown Studio"
+    },
+    {
+      "id": 7520,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent communication and left the place spotless. Perfect guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-27 14:20:54",
+      "guestName": "Asher Garcia",
+      "listingName": "The Garden View Flat"
+    },
+    {
+      "id": 7521,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and followed all instructions. A great experience.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-10-28 12:05:18",
+      "guestName": "Claire Rodriguez",
+      "listingName": "The Music Loft"
+    },
+    {
+      "id": 7522,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Pleasant and easy to communicate with. Left the home in great condition.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-29 19:45:43",
+      "guestName": "Owen Martinez",
+      "listingName": "The Bookworm's Nook"
+    },
+    {
+      "id": 7523,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Wonderful guests! Treated the home with respect and were very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-10-30 09:30:07",
+      "guestName": "Ellie Kim",
+      "listingName": "The Star Gazer's Cabin"
+    },
+    {
+      "id": 7524,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Left the apartment exactly as they found it. Great guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-10-31 17:15:32",
+      "guestName": "Caleb Brown",
+      "listingName": "The Architect's Studio"
+    },
+    {
+      "id": 7525,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent communication and very respectful of the neighborhood rules.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-01 15:00:56",
+      "guestName": "Maya Wilson",
+      "listingName": "The City Garden Apartment"
+    },
+    {
+      "id": 7526,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "A pleasure to host from start to finish. Very tidy and polite.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-02 12:45:21",
+      "guestName": "Isaac Smith",
+      "listingName": "The Vintage Coach House"
+    },
+    {
+      "id": 7527,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and quiet. Perfect guests for a peaceful stay.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 7
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-03 18:30:45",
+      "guestName": "Ariana Jones",
+      "listingName": "The Lakeside Cottage"
+    },
+    {
+      "id": 7528,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Followed all house rules and left the place in excellent condition.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-04 11:15:10",
+      "guestName": "Max Davis",
+      "listingName": "The Modern Loft"
+    },
+    {
+      "id": 7529,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great guests! Communication was clear and they were very respectful.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-05 16:55:34",
+      "guestName": "Eva Miller",
+      "listingName": "The Artist's Retreat"
+    },
+    {
+      "id": 7530,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Left the apartment spotless and were a joy to host.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-11-06 14:40:59",
+      "guestName": "Anthony Taylor",
+      "listingName": "The Sun-Drenched Flat"
+    },
+    {
+      "id": 7531,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful, clean, and communicative. Ideal guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-07 12:25:23",
+      "guestName": "Lydia Clark",
+      "listingName": "The Mountain Hideaway"
+    },
+    {
+      "id": 7532,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very tidy and followed all instructions. A smooth experience.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-08 19:05:48",
+      "guestName": "Jaxon Moore",
+      "listingName": "The Design Loft"
+    },
+    {
+      "id": 7533,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent guests! Would be happy to host them again in the future.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-09 09:50:12",
+      "guestName": "Natalie White",
+      "listingName": "The Canal View Apartment"
+    },
+    {
+      "id": 7534,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Clean, quiet, and respectful. Perfect guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-10 17:35:37",
+      "guestName": "Charles Anderson",
+      "listingName": "The Orchard Cottage"
+    },
+    {
+      "id": 7535,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great communication throughout their stay. Left everything very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-11-11 15:20:01",
+      "guestName": "Ximena Roberts",
+      "listingName": "The Skyline Loft"
+    },
+    {
+      "id": 7536,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "A delight to host. Very understanding and left the place tidy.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-12 13:05:26",
+      "guestName": "Josiah Hernandez",
+      "listingName": "The Bohemian Retreat"
+    },
+    {
+      "id": 7537,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful of the property and very clean. Thank you!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-13 18:45:50",
+      "guestName": "Valentina Martin",
+      "listingName": "The Cliffside House"
+    },
+    {
+      "id": 7538,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Perfect guests in every way. Highly recommended.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-14 11:30:15",
+      "guestName": "Adrian Lee",
+      "listingName": "The Glass Pavilion"
+    },
+    {
+      "id": 7539,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and followed all check-out instructions. Great guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-11-15 16:15:39",
+      "guestName": "Willow Thompson",
+      "listingName": "The Maple Cottage"
+    },
+    {
+      "id": 7540,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Pleasant and easy to communicate with. Left the home in great shape.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-16 14:00:04",
+      "guestName": "Ezra Garcia",
+      "listingName": "The Main Street Loft"
+    },
+    {
+      "id": 7541,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Wonderful guests! Treated the home with great care and were very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-17 11:45:28",
+      "guestName": "Delilah Rodriguez",
+      "listingName": "The Seaside Haven"
+    },
+    {
+      "id": 7542,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful and tidy. A very smooth hosting experience.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-18 19:25:53",
+      "guestName": "Bryan Martinez",
+      "listingName": "The Urban Ranch"
+    },
+    {
+      "id": 7543,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Great communication from start to finish. Left the place immaculate.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-11-19 09:10:17",
+      "guestName": "Margaret Kim",
+      "listingName": "The Poet's Loft"
+    },
+    {
+      "id": 7544,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very polite and left everything in perfect order. Thank you!",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-20 16:55:42",
+      "guestName": "Robert Brown",
+      "listingName": "The Observatory Suite"
+    },
+    {
+      "id": 7545,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Fantastic guests! Clear communication and very respectful of the space.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-21 14:40:06",
+      "guestName": "Maria Wilson",
+      "listingName": "The Hidden Courtyard"
+    },
+    {
+      "id": 7546,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "A pleasure to host. Left the apartment very clean and tidy.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-11-22 12:25:31",
+      "guestName": "David Smith",
+      "listingName": "The Riverside Cabin"
+    },
+    {
+      "id": 7547,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Respectful of the space and very clean. Welcome back any time.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-23 18:05:55",
+      "guestName": "Sophia Jones",
+      "listingName": "The Downtown Hideout"
+    },
+    {
+      "id": 7548,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent communication and left the place spotless. Perfect guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-24 10:50:20",
+      "guestName": "Joseph Davis",
+      "listingName": "The Garden Apartment"
+    },
+    {
+      "id": 7549,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Very clean and followed all instructions. A great experience.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-11-25 16:35:44",
+      "guestName": "Emily Miller",
+      "listingName": "The Music Studio"
+    },
+    {
+      "id": 7550,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Pleasant and easy to communicate with. Left the home in great condition.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 9
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-26 14:20:09",
+      "guestName": "John Taylor",
+      "listingName": "The Book Lover's Retreat"
+    },
+    {
+      "id": 7551,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Wonderful guests! Treated the home with respect and were very clean.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-27 12:05:33",
+      "guestName": "Sarah Clark",
+      "listingName": "The Star Gazer's Loft"
+    },
+    {
+      "id": 7552,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Left the apartment exactly as they found it. Great guests.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 8
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 9
+        }
+      ],
+      "submittedAt": "2020-11-28 19:45:58",
+      "guestName": "Thomas Moore",
+      "listingName": "The Architect's Den"
+    },
+    {
+      "id": 7553,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Excellent communication and very respectful of the neighborhood rules.",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-11-29 09:30:22",
+      "guestName": "Nancy White",
+      "listingName": "The City Oasis"
+    }
+  ]
+}
