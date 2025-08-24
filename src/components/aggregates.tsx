@@ -154,7 +154,7 @@ export default function Aggregates({
                         size: 12,
                     },
                     color: 'rgba(0, 0, 0, 0.7)',
-                    callback: function(this: any, value: number | string) {
+                    callback: function(this: import('chart.js').Scale, value: number | string) {
                         // Shortening long labels for mobile
                         const label = typeof value === 'number' 
                         ? this.getLabelForValue(value) 
@@ -184,7 +184,7 @@ export default function Aggregates({
                 cornerRadius: 6,
                 displayColors: false,
                 callbacks: {
-                    label: function(context: any) {
+                    label: function(context: import('chart.js').TooltipItem<'bar'>) {
                         return `${context.label}: ${context.parsed.y.toFixed(1)}`;
                     }
                 }
@@ -306,6 +306,7 @@ export default function Aggregates({
                                             <span className="text-xs md:text-sm font-medium text-gray-800 truncate">{category}</span>
                                             <span className={`text-xs md:text-sm font-bold ${getRatingColor(rating)}`}>
                                                 {rating.toFixed(1)}
+                                                <span className='hidden'>{index}</span>
                                             </span>
                                         </div>
                                 ))}

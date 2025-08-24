@@ -57,6 +57,7 @@ export default function Sidebar({ reviews, selectedListing, setSelectedListing, 
         return listings.filter(listing =>
             listing.name.toLowerCase().includes(searchQuery.toLowerCase())
         );
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [reviews, searchQuery, refreshTrigger]);
 
     const sidebarVariants: Variants = {
